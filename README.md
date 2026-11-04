@@ -1,4 +1,4 @@
-# Cyber-Threat-Analytics-Platform-with-Incident-Visualization-System-Team-C-
+# Cyber Threat Analytics Platform with Incident Visualization System
 Hey hi
 how to communicate team mate 
 here only
