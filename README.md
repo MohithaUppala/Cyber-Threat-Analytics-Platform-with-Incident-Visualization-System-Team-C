@@ -30,13 +30,13 @@ Demonstrate the use of Business Intelligence tools for effective cybersecurity m
 
 ## 🛠️ Technologies Used
 
-📊 **Microsoft Power BI** – Dashboard creation and data visualization
-**Power Query Editor** – Data cleaning and preprocessing
-**DAX (Data Analysis Expressions)** – Calculated columns, measures, and KPIs
-**Kaggle** – Cybersecurity dataset source
-**Power BI Desktop** – Report development
-**Power BI Service** – Dashboard publishing and sharing
-**Git & GitHub** – Version control and project hosting
+**Microsoft Power BI** – Dashboard creation and data visualization<br>
+**Power Query Editor** – Data cleaning and preprocessing<br>
+**DAX (Data Analysis Expressions)** – Calculated columns, measures, and KPIs<br>
+**Kaggle** – Cybersecurity dataset source<br>
+**Power BI Desktop** – Report development<br>
+**Power BI Service** – Dashboard publishing and sharing<br>
+**Git & GitHub** – Version control and project hosting<br>
 
 ## 🧹 Data Preprocessing
 
