@@ -74,7 +74,7 @@ This repository contains the Power BI project, individual team member submission
 **Risk Scoring** — Combine incident frequency, financial loss, affected users, and resolution time into a score for comparing risks across attack types and industries.<br>
 **Detailed Drill-Through Pages** — Let users select a country, industry, or attack type and open a dedicated page with its trends, vulnerabilities, and defense mechanisms.<br>
 ## 🏁 Conclusion
-## 🏁 Conclusion
+
 
 ### Project Summary
 
@@ -104,6 +104,6 @@ The dashboards are based on the **Global Cybersecurity Threats 2015–2024** dat
 The findings reflect the incidents included in the dataset and should be interpreted within its 2015–2024 coverage.<br>
 Download `Global Cybersecurity Threats.pbix` and open it in **Power BI Desktop** to explore the interactive dashboards.
 ## 📄 License
-## 📄 License
+
 
 This project is licensed under the **MIT License**. See the `LICENSE` file in this repository for the full license terms.
