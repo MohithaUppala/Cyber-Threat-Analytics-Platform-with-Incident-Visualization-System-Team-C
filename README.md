@@ -72,6 +72,37 @@ This repository contains the Power BI project, individual team member submission
 **Incident Forecasting** — Use historical data to estimate future incident volumes and help teams plan response resources.<br>
 **Risk Scoring** — Combine incident frequency, financial loss, affected users, and resolution time into a score for comparing risks across attack types and industries.<br>
 **Detailed Drill-Through Pages** — Let users select a country, industry, or attack type and open a dedicated page with its trends, vulnerabilities, and defense mechanisms.<br>
+## 🏁 Conclusion
+## 🏁 Conclusion
 
+### Project Summary
 
+The Cyber Threat Analytics Platform analyzes global cybersecurity incident records from 2015 to 2024.<br>
+The dataset was cleaned using Power Query and organized in Power BI for analysis.<br>
+The report brings together information on attack types, vulnerabilities, defense mechanisms, and incident impact.<br>
+Users can filter the data by year, country, industry, and attack type to explore specific patterns.<br>
 
+### Key Achievements
+
+The project delivered seven interactive Power BI dashboards for exploring cybersecurity risks and incident impacts.<br>
+DAX measures summarize total incidents, total financial loss, total affected users, and average resolution time.<br>
+Maps and trend charts show how incident impact varies across countries and years.<br>
+A decomposition tree lets users break down financial losses by vulnerability, attack type, industry, and year.<br>
+### Project Importance
+
+The dashboards help users identify which industries recorded the highest financial losses and which attack types took longer to resolve.<br>
+Comparing incident frequency with financial impact helps highlight costly attack types that occur less often.<br>
+Reviewing resolution times alongside defense mechanisms can help teams decide where to investigate response delays.<br>
+These insights provide a starting point for prioritizing risks and planning incident response.<br>
+## 💬 Contributors
+Uppala Mohitha<br>
+Sourabh Sisodia<br>
+#### Year : 2026
+## 📌 Notes
+The dashboards are based on the **Global Cybersecurity Threats 2015–2024** dataset sourced from Kaggle.<br>
+The findings reflect the incidents included in the dataset and should be interpreted within its 2015–2024 coverage.<br>
+Download `Global Cybersecurity Threats.pbix` and open it in **Power BI Desktop** to explore the interactive dashboards.
+## 📄 License
+## 📄 License
+
+This project is licensed under the **MIT License**. See the `LICENSE` file in this repository for the full license terms.
