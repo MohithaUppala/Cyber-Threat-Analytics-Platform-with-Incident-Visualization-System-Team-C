@@ -11,13 +11,14 @@ Infosys Springboard Virtual Internship 7.0
 
 ### Project Description<br>
 The Cyber Threat Analytics Platform with Incident Visualization System is a Power BI-based data analytics project that transforms raw cybersecurity incident data into interactive dashboards. The project analyzes global cybersecurity threats from 2015 to 2024, providing meaningful insights through visualizations, KPIs, and reports.<br>
-**Purpose**<br>
+### Purpose<br>
 The primary purpose of this project is to help users understand cybersecurity trends by presenting complex data in a simple and interactive format. It enables users to analyze attack patterns, financial losses, affected industries, attack sources, and incident resolution times, supporting informed decision-making.<br>
-**Problem Statement**<br>
+### Problem Statement<br>
 Cybersecurity data is often large, complex, and difficult to interpret using traditional reports or spreadsheets. Organizations and analysts face challenges in identifying threat trends, measuring financial impacts, and evaluating the effectiveness of defense mechanisms. This project addresses these challenges by converting raw data into clear, interactive dashboards that simplify analysis and improve accessibility.<br>
-**Importance**<br>
+### Importance<br>
 As cyber threats continue to grow worldwide, data-driven analysis has become essential for effective cybersecurity management. This project helps security analysts, researchers, students, and decision-makers identify emerging threats, understand risk patterns, monitor incident performance, and support strategic planning. It demonstrates how Business Intelligence (BI) tools like Microsoft Power BI can be used to transform cybersecurity data into actionable insights.
-<br>**Key Objectives**<br>
+<br> 
+### Key Objectives <br>
 - Analyze global cybersecurity incidents from 2015–2024.
 - Visualize attack types, financial losses, and affected industries.
 - Monitor incident resolution time and defense mechanisms.
