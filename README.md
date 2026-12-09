@@ -96,7 +96,7 @@ Comparing incident frequency with financial impact helps highlight costly attack
 Reviewing resolution times alongside defense mechanisms can help teams decide where to investigate response delays.<br>
 These insights provide a starting point for prioritizing risks and planning incident response.<br>
 ## 💬 Contributors
-Uppala Mohitha<br>
+Mohitha Uppala <br>
 Sourabh Sisodia<br>
 #### Year : 2026
 ## 📌 Notes
