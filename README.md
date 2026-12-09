@@ -7,15 +7,22 @@ Infosys Springboard Virtual Internship 7.0
 **Batch** : 04 <br>
 **Team** : Team C <br>
 
-## 🚀 Project Overview
+## 📌 Project Overview
 
-The Cyber Threat Analytics Platform with Incident Visualization System is a Power BI based business intelligence project designed to analyze global cybersecurity threats from 2015 to 2024. 🌍  
-It utilizes Power Query for data cleaning, preprocessing, and transformation to ensure accurate and reliable analysis.   
-The project presents interactive dashboards that visualize cyber attack trends, financial losses, affected users, target industries, and attack sources.  
-Various charts, KPI cards, and slicers enable users to explore cybersecurity data from multiple perspectives. 
-The dashboards help identify threat patterns, compare attack impacts across countries and years, and generate meaningful insights for decision-making.   
-This project demonstrates the effective use of **Power BI, Power Query, and DAX** for transforming raw cybersecurity data into informative visual reports.   
-It serves as a practical business intelligence solution for understanding cybersecurity trends and supporting data-driven security strategies. 
+**Project Description**
+The Cyber Threat Analytics Platform with Incident Visualization System is a Power BI-based data analytics project that transforms raw cybersecurity incident data into interactive dashboards. The project analyzes global cybersecurity threats from 2015 to 2024, providing meaningful insights through visualizations, KPIs, and reports.
+**Purpose**
+The primary purpose of this project is to help users understand cybersecurity trends by presenting complex data in a simple and interactive format. It enables users to analyze attack patterns, financial losses, affected industries, attack sources, and incident resolution times, supporting informed decision-making.
+**Problem Statement**
+Cybersecurity data is often large, complex, and difficult to interpret using traditional reports or spreadsheets. Organizations and analysts face challenges in identifying threat trends, measuring financial impacts, and evaluating the effectiveness of defense mechanisms. This project addresses these challenges by converting raw data into clear, interactive dashboards that simplify analysis and improve accessibility.
+**Importance**
+As cyber threats continue to grow worldwide, data-driven analysis has become essential for effective cybersecurity management. This project helps security analysts, researchers, students, and decision-makers identify emerging threats, understand risk patterns, monitor incident performance, and support strategic planning. It demonstrates how Business Intelligence (BI) tools like Microsoft Power BI can be used to transform cybersecurity data into actionable insights.
+**Key Objectives**
+- Analyze global cybersecurity incidents from 2015–2024.
+- Visualize attack types, financial losses, and affected industries.
+- Monitor incident resolution time and defense mechanisms.
+- Develop interactive dashboards using Microsoft Power BI.
+- Enable data-driven decision-making through KPIs and visual analytics.
 
 ## 🎯 Project Objectives
 
