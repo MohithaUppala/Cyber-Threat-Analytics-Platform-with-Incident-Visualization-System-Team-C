@@ -23,16 +23,16 @@ As cyber threats continue to grow worldwide, data-driven analysis has become ess
 - Monitor incident resolution time and defense mechanisms.
 - Develop interactive dashboards using Microsoft Power BI.
 - Enable data-driven decision-making through KPIs and visual analytics.
+## 🗂️ Project Files
+This repository contains the Power BI project, individual team member submissions, and the final team deliverables.<br>
+**Global Cybersecurity Threats** — Interactive Power BI report for exploring cybersecurity incidents from 2015 to 2024, including financial losses, affected users, and incident resolution times. Open it in Power BI Desktop.<br>
+**Team-C Reports** — Individual PDF reports submitted by Team C members.<br>
+**Team-C Presentations** — Presentation files prepared by Team C members.<br>
+**Team Final Report**— Combined team report covering the project objectives, methodology, dashboard design, and findings.<br>
+**Team Final Presentation** — Final team slide deck summarizing the project, dashboards, and key findings.<br>
+**README.md**— Project overview and guide to the repository.<br>
+**LICENSE** — MIT License terms for the repository.<br>
 
-## 🎯 Project Objectives
-
-Analyze global cybersecurity threat data from 2015–2024 using Microsoft Power BI.
-Clean, preprocess, and transform raw data using Power Query to improve data quality and accuracy.
-Develop interactive dashboards to visualize cyber attack trends, financial losses, affected users, and target industries.
-Identify patterns, trends, and key insights to support data-driven cybersecurity analysis.
-Monitor the impact of different attack types across countries, industries, and time periods.
-Create KPI cards and visual reports that provide quick and meaningful business insights.
-Demonstrate the use of Business Intelligence tools for effective cybersecurity monitoring and decision-making.
 
 ## 🛠️ Technologies Used
 
